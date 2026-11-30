@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "robotwin",
+      "repo": "H-EmbodVis/TurboVLA",
+      "revision": "9cdb576ed9c56039b9c1149142ed654e876bad76",
+      "destination": "external/pretrained/TurboVLA",
+      "allow_patterns": [
+        "checkpoints/robotwin/steps_150000_ema_pytorch_model.pt"
+      ],
+      "sha256": {
+        "checkpoints/robotwin/steps_150000_ema_pytorch_model.pt": "5fae4c5a51fae4ffd1aa1d41474b24eea39a95a7111d23c7173f012ac542fdff"
+      },
+      "url": "https://huggingface.co/H-EmbodVis/TurboVLA/tree/9cdb576ed9c56039b9c1149142ed654e876bad76"
+    }
+  ]
+}

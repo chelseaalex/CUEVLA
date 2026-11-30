@@ -1,0 +1,5 @@
+host: 127.0.0.1
+port: 8765
+# Fitted query gate (src/cuevla/robotwin/gate_train.py); its calibrated threshold is stored in the file.
+gate: runs/robotwin/gate/gate.pt
+maximum_gap: 8

@@ -1,0 +1,12 @@
+[project]
+name = "cuevla"
+version = "0.1.0"
+description = "Execution-aware refinement and selective query reuse for a frozen TurboVLA policy"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["cuevla*"]
